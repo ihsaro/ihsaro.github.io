@@ -1,5 +1,9 @@
 import { RawTreeNode } from "@/models";
-import { BatchieTab, TableOfContentPage } from "@/components/routes/blogs";
+import {
+    BatchieTab,
+    Disposito,
+    TableOfContentPage,
+} from "@/components/routes/blogs";
 
 const BlogInventory: Array<RawTreeNode> = [
     /*
@@ -33,6 +37,11 @@ const BlogInventory: Array<RawTreeNode> = [
                 component: BatchieTab,
                 title: "BatchieTab",
                 url: "batchie-tab",
+            },
+            {
+                component: Disposito,
+                title: "Disposito",
+                url: "disposito",
             },
         ],
     },

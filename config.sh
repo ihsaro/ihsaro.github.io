@@ -4,6 +4,7 @@ folders=(
   "blogs"
   "blogs/product-adventures"
   "blogs/product-adventures/batchie-tab"
+  "blogs/product-adventures/disposito"
   "work-experience"
 )
 
