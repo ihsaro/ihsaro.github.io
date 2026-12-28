@@ -1,5 +1,21 @@
 import * as React from "react";
 
+type ScreenshotProps = {
+    alt: string;
+    name: string;
+};
+
+const Screenshot: React.FC<ScreenshotProps> = ({ alt, name }) => (
+    <img
+        className="my-3 h-auto w-full rounded-xl border border-[var(--color-muted)]/60"
+        src={`/disposito/${name}.png`}
+        alt={alt}
+        width={2005}
+        height={1321}
+        loading="lazy"
+    />
+);
+
 const Disposito: React.FC = () => {
     return (
         <article className="flex flex-col gap-5 text-[15px] leading-relaxed text-[var(--color-fg)]/90">
@@ -35,6 +51,10 @@ const Disposito: React.FC = () => {
                 any event where people take photos and then forget to share
                 them.
             </p>
+            <Screenshot
+                name="home"
+                alt="The landing page of Disposito, with a drawing of a disposable camera and the words: One camera, shared by everyone."
+            />
             <p>
                 The idea is simple: one camera, shared by everyone. Your guests
                 take the pictures, and you develop the film. In practice, it
@@ -42,7 +62,13 @@ const Disposito: React.FC = () => {
             </p>
 
             <ol className="ml-5 list-decimal space-y-1.5 marker:text-[var(--color-muted)]">
-                <li>An admin (most probably you) creates an event.</li>
+                <li>
+                    An admin (most probably you) creates an event.
+                    <Screenshot
+                        name="new-event"
+                        alt="The form to create an event, with its name, description, dates, shots per person, and whether it is published."
+                    />
+                </li>
                 <li>
                     The guests sign up and upload their photos and videos to it.
                     At this point, they only see their own.
@@ -54,6 +80,10 @@ const Disposito: React.FC = () => {
                 <li>
                     Whatever is approved can be viewed and downloaded by
                     everyone, right from the browser.
+                    <Screenshot
+                        name="photo"
+                        alt="A shared photo taking up the whole page, with a button to download it."
+                    />
                 </li>
             </ol>
 
@@ -71,6 +101,10 @@ const Disposito: React.FC = () => {
                 <li>
                     Keep an event as a draft, so that nobody sees it before it
                     is ready.
+                    <Screenshot
+                        name="events"
+                        alt="The list of events, sorted into happening now, coming up and past. One of them is marked as a draft."
+                    />
                 </li>
                 <li>
                     Select a bunch of photos and approve, delete or stop sharing
@@ -86,6 +120,10 @@ const Disposito: React.FC = () => {
                 And for everyone, guests included: select the photos that you
                 like, and download them all as a single zip file.
             </p>
+            <Screenshot
+                name="event"
+                alt="The page of an event as a guest, with a box to upload photos, and a gallery where photos can be selected and downloaded."
+            />
             <p>
                 Now, for my fellow geeks. Unlike BatchieTab, this one was not
                 completed in 1 day, it took me a bit more than 2 weeks. The API
