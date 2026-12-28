@@ -102,6 +102,18 @@ const Disposito: React.FC = () => {
                 <code>docker compose up -d --build</code>
             </pre>
             <p>
+                The code is on the project's{" "}
+                <a
+                    className="font-medium text-[var(--color-fg)] underline decoration-[var(--color-border)] decoration-2 underline-offset-4 transition-colors hover:decoration-[var(--color-fg)]"
+                    target="_blank"
+                    rel="noreferrer"
+                    href="https://github.com/ihsaro/disposito"
+                >
+                    GitHub page
+                </a>
+                , along with the steps to run it on Windows, macOS and Linux.
+            </p>
+            <p>
                 My favourite part has to be the zip file though. It is created
                 while you are downloading it, so there is nothing to prepare
                 beforehand, nothing to clean up afterwards, and the server
@@ -113,13 +125,13 @@ const Disposito: React.FC = () => {
                 <p className="font-semibold">A last, but very important note</p>
                 <p className="mt-1 text-[var(--color-muted)]">
                     DO NOT cancel your photographer just yet. At the time of
-                    writing, Disposito is not hosted anywhere and its code is
-                    not public. There are still a few things to take care of
-                    before it can be trusted with a real event: the production
-                    Docker setup is there and I tested it locally, but it has
-                    yet to be tested on an actual production server, and we all
-                    know how "it works on my machine" usually ends. If something
-                    is not working properly, please contact me via{" "}
+                    writing, Disposito is not hosted anywhere. There are still a
+                    few things to take care of before it can be trusted with a
+                    real event: the production Docker setup is there and I
+                    tested it locally, but it has yet to be tested on an actual
+                    production server, and we all know how "it works on my
+                    machine" usually ends. If something is not working properly,
+                    please contact me via{" "}
                     <a
                         className="font-medium text-[var(--color-fg)] underline decoration-[var(--color-border)] decoration-2 underline-offset-4 transition-colors hover:decoration-[var(--color-fg)]"
                         target="_blank"
