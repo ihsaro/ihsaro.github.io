@@ -90,12 +90,13 @@ const Disposito: React.FC = () => {
                 Now, for my fellow geeks. Unlike BatchieTab, this one was not
                 completed in 1 day, it took me a bit more than 2 weeks. The API
                 is made with ASP.NET Core on .NET 11, the website with Blazor,
-                and the data sits in PostgreSQL. The pages are entirely rendered
-                on the server, with only a pinch of JavaScript where there was
-                no way around it, and Bootstrap 6 on top (yes, the alpha, I like
-                to live dangerously). Everything runs in Docker, meaning that
-                the whole application, database included, starts with one
-                command:
+                and the data sits in PostgreSQL. Full disclosure: the Blazor
+                project has been vibe-coded from start to finish 🙈. Its pages
+                are entirely rendered on the server, with only a pinch of
+                JavaScript where there was no way around it, and Bootstrap 6 on
+                top (yes, the alpha, I like to live dangerously). Everything
+                runs in Docker, meaning that the whole application, database
+                included, starts with one command:
             </p>
             <pre className="overflow-x-auto rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4 text-sm">
                 <code>docker compose up -d --build</code>
@@ -114,9 +115,20 @@ const Disposito: React.FC = () => {
                     DO NOT cancel your photographer just yet. At the time of
                     writing, Disposito is not hosted anywhere and its code is
                     not public. There are still a few things to take care of
-                    before it can be trusted with a real event, for example, it
-                    does not verify the email addresses that people sign up
-                    with.
+                    before it can be trusted with a real event: the production
+                    Docker setup is there and I tested it locally, but it has
+                    yet to be tested on an actual production server, and we all
+                    know how "it works on my machine" usually ends. If something
+                    is not working properly, please contact me via{" "}
+                    <a
+                        className="font-medium text-[var(--color-fg)] underline decoration-[var(--color-border)] decoration-2 underline-offset-4 transition-colors hover:decoration-[var(--color-fg)]"
+                        target="_blank"
+                        rel="noreferrer"
+                        href="https://www.linkedin.com/in/muhammad-idjaz-ali-hossanee-5b5913167"
+                    >
+                        LinkedIn
+                    </a>
+                    .
                 </p>
             </div>
 
